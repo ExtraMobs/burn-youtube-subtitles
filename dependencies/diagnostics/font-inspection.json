@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "measuredAt": "2026-08-11",
+  "browser": {
+    "product": "Playwright Chromium",
+    "version": "151.0.7922.34",
+    "playwrightRevision": 1234
+  },
+  "method": "CSS.getPlatformFontsForNode on synthetic Latin text after the YouTube captions module loaded",
+  "declaredStack": "\"YouTube Noto\", Roboto, Arial, Helvetica, sans-serif",
+  "weight": 700,
+  "youtubePage": {
+    "resolvedFamily": "Roboto",
+    "postScriptName": "Roboto-Bold",
+    "isCustomFont": true,
+    "glyphCount": 38,
+    "fontRequest": "https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2"
+  },
+  "blankPageControl": {
+    "resolvedFamily": "Arial",
+    "postScriptName": "Arial-BoldMT",
+    "isCustomFont": false,
+    "glyphCount": 38
+  },
+  "limitations": [
+    "The official pt-BR track was advertised but marked is_servable=false in the anonymous browser session.",
+    "The probe uses the exact caption font stack but is not an observed official caption node.",
+    "The result proves the Latin fallback used in this session; other scripts may resolve another face."
+  ]
+}
